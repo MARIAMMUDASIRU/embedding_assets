@@ -1,4 +1,5 @@
 import syrup from "./assets/images/Lemon Syrup (Korean-style Lemon Cheong).jpg";
+import VideoPlayer from "./Video";
 
 function App() {
   const stawberryCheongUrl =
@@ -23,6 +24,7 @@ function App() {
         height={250}
         width={200}
       />
+      <VideoPlayer />
     </>
   );
 }
